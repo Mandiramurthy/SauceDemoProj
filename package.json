@@ -1,0 +1,23 @@
+{
+  "name": "saucedemo_page",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "playwright test",
+    "build": "tsc",
+    "clean": "tsc --build --clean",
+    "test:list": "playwright test --list"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}

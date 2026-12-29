@@ -1,0 +1,30 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+obj/
+*.tsbuildinfo
+app.js
+app.js.map
+app.d.ts
+app.d.ts.map
+
+# Playwright reports
+playwright-report/
+test-results/
+blob-report/
+report/
+
+# Environment variables
+.env
+.env.*
+
+# IDE files
+.vs/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
