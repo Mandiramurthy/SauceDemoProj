@@ -8,7 +8,10 @@ export default defineConfig({
 
     fullyParallel: true,
 
-    reporter: 'list',
+    reporter: [
+    ['list'],
+    ['html', { outputFolder: 'playwright-report', open: 'never' }]
+],
 
     use: {
         baseURL: 'https://www.saucedemo.com/',
